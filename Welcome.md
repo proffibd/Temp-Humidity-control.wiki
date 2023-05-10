@@ -1,0 +1,1 @@
+Write welcome and add a picture
