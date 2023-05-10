@@ -1,1 +1,0 @@
-Create a welcome with a brief intro and picture
