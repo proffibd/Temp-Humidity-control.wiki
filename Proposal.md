@@ -1,4 +1,4 @@
-Welcome to the Temp/Humidity-control wiki!
+ECE 484 Final Group Project Proposal!
 
 Authors: Bukunmi Araba, Regina Badami, and Brent Proffitt
 
